@@ -1,0 +1,79 @@
+.slider-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 695px; // Formların rahat görünmesi için artırıldı
+  overflow: hidden;
+  position: relative;
+}
+
+.cards-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  height: 480px; // Kart yüksekliği form içeriklerine uygun hale getirildi
+}
+
+.card-item {
+  position: absolute;
+  width: 500px; // Kart genişliği form alanları için 380px yapıldı
+  height: 600px;
+  transition: transform 0.4s ease-in-out, opacity 0.4s ease-in-out, z-index 0.4s;
+  cursor: pointer;
+  user-select: none;
+
+  /* İçerdeki <app-register>, <app-login> gibi bileşenlerin kartı tam kaplamasını sağlar */
+  > * {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  /* Aktif OLMAYAN (yandaki) kartların içindeki input/buton tıklamalarını kapatır, 
+     böylece karta tıklayınca sadece slider kayar */
+  &:not(.active) {
+    pointer-events: auto;
+    * {
+      pointer-events: none;
+    }
+  }
+
+  /* 1. Ortadaki (Aktif) Kart */
+  &.active {
+    transform: translateX(0) scale(1);
+    opacity: 1;
+    z-index: 10;
+  }
+
+  /* 2. Sol Taraftaki Kart */
+  &.prev {
+    transform: translateX(-70%) scale(0.85);
+    opacity: 0.6;
+    z-index: 5;
+  }
+
+  /* 3. Sağ Taraftaki Kart */
+  &.next {
+    transform: translateX(70%) scale(0.85);
+    opacity: 0.6;
+    z-index: 5;
+  }
+
+  /* 4. Dışarıda Kalan Diğer Kartlar */
+  &.far-prev {
+    transform: translateX(-130%) scale(0.7);
+    opacity: 0;
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  &.far-next {
+    transform: translateX(130%) scale(0.7);
+    opacity: 0;
+    z-index: 1;
+    pointer-events: none;
+  }
+}

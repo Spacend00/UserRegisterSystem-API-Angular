@@ -1,0 +1,23 @@
+<div class="slider-wrapper">
+  <div class="cards-container">
+    <div class="card-item" [ngClass]="getCardClass(0)" (click)="setActiveCard(0)">
+      <app-register></app-register>
+    </div>
+
+    <div class="card-item" [ngClass]="getCardClass(1)" (click)="setActiveCard(1)">
+      <app-login></app-login>
+    </div>
+
+    <div class="card-item" [ngClass]="getCardClass(2)" (click)="setActiveCard(2)">
+      <app-update></app-update>
+    </div>
+
+    <div class="card-item" [ngClass]="getCardClass(3)" (click)="setActiveCard(3)">
+      <app-get-all></app-get-all>
+    </div>
+
+    <div class="card-item" [ngClass]="getCardClass(4)" (click)="setActiveCard(4)">
+      <app-soft-delete></app-soft-delete>
+    </div>
+  </div>
+</div>

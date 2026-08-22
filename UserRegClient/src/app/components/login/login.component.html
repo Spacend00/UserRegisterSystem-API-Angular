@@ -1,0 +1,12 @@
+<div class="card shadow text-center">
+    <h5 class="card-header">Login</h5>
+    <div class="card-body">
+        <div class="form" [formGroup]="loginForm">
+            <input class="form-control mb-3" type="email" formControlName="email" placeholder="Örnek@email.com">
+            <input class="form-control mb-3" type="password" formControlName="password" placeholder="********">
+            <div class="sticky-button-wrapper">
+                <button class="btn btn-primary w-100" (click)="onSumbit()">Giriş yap</button>
+            </div>
+        </div>
+    </div>
+</div>

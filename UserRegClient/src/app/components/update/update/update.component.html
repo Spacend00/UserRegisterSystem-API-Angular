@@ -1,0 +1,12 @@
+<div class="card shadow text-center">
+    <h5 class="card-header">Update</h5>
+    <div class="card-body" [formGroup]="updateBody">
+        <input class="form-control mb-3" type="text" formControlName="id" placeholder="User Id">
+        <input class="form-control mb-3" type="text" formControlName="firstName" placeholder="Ad">
+        <input class="form-control mb-3" type="text" formControlName="lastName" placeholder="Soyad">
+        <input class="form-control mb-3" type="text" formControlName="email" placeholder="Örnek@mail.com">
+        <div class="sticky-button-wrapper">
+            <button class="btn btn-warning w-100" (click)="onSumbit()">Güncelle</button>
+        </div>
+    </div>
+</div>

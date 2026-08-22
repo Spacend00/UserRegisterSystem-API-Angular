@@ -1,0 +1,16 @@
+<div class="card shadow text-center ">
+    <h5 class="card-header">All Users</h5>
+    <div class="card-body">
+        <ul class="list-group mb-3 ">
+            @for (item of responseData(); track item.id) {
+                <li class="list-group-item text-start">
+                    Id: {{ item.id }} <br> Name: {{ item.fullName}} <br>
+                    Email: {{item.email}} <br> IsActive: {{item.isActive}}
+                </li>
+            }
+        </ul>
+        <div class="sticky-button-wrapper">
+            <button class="btn btn-info w-100" (click)="onSumbit()">Listele</button>
+        </div>
+    </div>
+</div>

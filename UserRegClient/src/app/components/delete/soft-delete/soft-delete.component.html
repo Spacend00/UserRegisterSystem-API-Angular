@@ -1,0 +1,9 @@
+<div class="card shadow text-center">
+    <h5 class="card-header">Delete</h5>
+    <div class="card-body" [formGroup]="deleteForm">
+        <input class="form-control" type="text" formControlName="id" placeholder="Id">
+        <div class="sticky-button-wrapper">
+            <button class="btn btn-danger w-100" (click)="onSumbit()">Sil</button>
+        </div>
+    </div>
+</div>

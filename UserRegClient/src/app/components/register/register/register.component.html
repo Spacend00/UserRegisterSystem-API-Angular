@@ -1,0 +1,14 @@
+<div class="card shadow text-center">
+    <h5 class="card-header">Register</h5>
+    <div class="card-body">
+        <div class="form" [formGroup]="registerForm">
+            <input class="form-control mb-3" type="text" formControlName="firstName" placeholder="Ad">
+            <input class="form-control mb-3" type="text" formControlName="lastName" placeholder="Soyad">
+            <input class="form-control mb-3" type="email" formControlName="email" placeholder="örnek@mail.com">
+            <input class="form-control mb-3" type="password" formControlName="password" placeholder="Şifre">
+        </div>        
+        <div class="sticky-button-wrapper">
+            <button class="btn btn-success w-100" (click)="onSumbit()" >Kayıt ol</button>
+        </div>
+    </div>
+</div>
