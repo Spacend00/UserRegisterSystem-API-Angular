@@ -1,6 +1,6 @@
 .card {
   position: absolute;
-  width: 100%; // Kart genişliği form alanları için 380px yapıldı
+  width: 100%;
   height: 100%;
   transition: transform 0.4s ease-in-out, opacity 0.4s ease-in-out, z-index 0.4s;
   cursor: pointer;
@@ -13,7 +13,7 @@
     left: 0;
     right: 0;
     padding: 1rem;
-    background: white; // Arkadaki içeriğin buton altından görünmemesi için
+    background: white;
     border-top: 1px solid #dee2e6;
     z-index: 5;
 }

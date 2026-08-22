@@ -1,6 +1,6 @@
 .card {
   position: absolute;
-  width: 100%; // Kart genişliği form alanları için 380px yapıldı
+  width: 100%;
   height: 100%;
 }
 
@@ -10,21 +10,20 @@
     left: 0;
     right: 0;
     padding: 1rem;
-    background: white; // Arkadaki içeriğin buton altından görünmemesi için
+    background: white;
     border-top: 1px solid #dee2e6;
     z-index: 5;
 }
 
 .card-body {
-    max-height: 500px;  // Bu yüksekliği aşınca kaydırma çubuğu çıkar
-    overflow-y: auto;   // Taşan içeriği kaydırılabilir yapar
+    max-height: 500px;
+    overflow-y: auto;
     
-    /* İsteğe bağlı: İnce ve şık kaydırma çubuğu görünümü */
     &::-webkit-scrollbar {
       width: 6px;
     }
     &::-webkit-scrollbar-thumb {
-      background-color: #0d6efd; // Bootstrap primary rengi
+      background-color: #0d6efd;
       border-radius: 4px;
     }
     &::-webkit-scrollbar-track {
