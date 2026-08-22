@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="UserRegSystem.Application.Tests/UserRegSystem.Application.Tests.csproj" Id="f2546bfb-e7d2-4bc8-937a-222a16d82952" />
+  <Project Path="UserRegSystem.Application/UserRegSystem.Application.csproj" />
+  <Project Path="UserRegSystem.Domain.Tests/UserRegSystem.Domain.Tests.csproj" Id="3defce04-5102-48f8-a18d-3c7cbb774169" />
+  <Project Path="UserRegSystem.Domain/UserRegSystem.Domain.csproj" />
+  <Project Path="UserRegSystem.Infrastructure/UserRegSystem.Infrastructure.csproj" />
+  <Project Path="UserRegSystem.UI/UserRegSystem.UI.csproj" />
+</Solution>
