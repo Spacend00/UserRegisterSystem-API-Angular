@@ -1,6 +1,6 @@
-# 🚀 UserSphere — Full-Stack User Management System
+# 🚀 UserReg-API&Client — Full-Stack User Management System
 
-UserSphere, backend tarafında **Clean Architecture** ve **CQRS** prensipleriyle geliştirilmiş, frontend tarafında ise **Angular Standalone Components** ve dinamik bir **Coverflow/Card Slider** arayüzü sunan modern bir tam yığın (full-stack) kullanıcı yönetim sistemidir.
+UserReg-API&Client, backend tarafında **Clean Architecture** ve **CQRS** prensipleriyle geliştirilmiş, frontend tarafında ise **Angular Standalone Components** ve dinamik bir **Coverflow/Card Slider** arayüzü sunan modern bir tam yığın (full-stack) kullanıcı yönetim sistemidir.
 
 ---
 
